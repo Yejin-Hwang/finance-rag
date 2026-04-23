@@ -1,0 +1,141 @@
+chunk_size,top_k,query,expected,got,latency
+256,1,What was Tesla's total revenues in 2025 in millions?,94827,Tesla's total revenues in 2025 were $430 million.,0.94
+256,1,What was Apple's total net sales in 2025 in millions?,416161,"Apple's total net sales in 2025 were $416,161 million.",0.5
+256,1,What was Microsoft's total revenue in 2025 in millions?,281724,Microsoft's total revenue in 2025 was $245.1 billion.,0.41
+256,1,What was Google's total revenues in 2025 in millions?,402836,"Google's total revenues in 2025 were $402,836 million.",0.56
+256,1,What was Amazon's total net sales in 2025 in millions?,716924,The total net sales for Amazon in 2025 were $469 billion.,0.44
+256,1,What was Tesla's net income in 2025 in millions?,3855,"To determine Tesla's net income in 2025, we would need additional information from the SEC 10-K filing, specifically the income statement section that provides details on revenues, expenses, and other income items. Without this information, we cannot calculate the net income.",1.08
+256,1,What was Apple's operating income in 2025 in millions?,133050,"To determine Apple's operating income in 2025, we need to subtract the provision for income taxes from income before provision for income taxes. 
+
+Income before provision for income taxes in 2025 was $82.0 billion.
+
+Provision for income taxes in 2025 was $20.719 billion.
+
+Therefore, Apple's operating income in 2025 was $82.0 billion - $20.719 billion = $61.281 billion.",1.39
+256,1,What was Microsoft's net income in 2025 in millions?,128528,"Microsoft's net income in 2025 was $245,122 million.",0.91
+256,1,What was Tesla's gross profit in 2025 in millions?,17094,"To calculate Tesla's gross profit in 2025, we need to subtract the cost of revenues from the revenues. 
+
+Revenues from xAI for Megapack products = $430 million
+Cost of revenues from xAI = $285 million
+
+Gross profit = Revenues - Cost of revenues
+Gross profit = $430 million - $285 million
+Gross profit = $145 million
+
+Therefore, Tesla's gross profit in 2025 was $145 million.",1.36
+256,1,What was Amazon's net income in 2025 in millions?,77670,The net income for Amazon in 2025 was not provided in the context.,0.47
+256,3,What was Tesla's total revenues in 2025 in millions?,94827,"Tesla's total revenues in 2025 were $94,827 million.",0.54
+256,3,What was Apple's total net sales in 2025 in millions?,416161,"Apple's total net sales in 2025 were $416,161 million.",0.48
+256,3,What was Microsoft's total revenue in 2025 in millions?,281724,"Microsoft's total revenue in 2025 was $281,724 million.",1.27
+256,3,What was Google's total revenues in 2025 in millions?,402836,"Google's total revenues in 2025 were $402,836 million.",0.57
+256,3,What was Amazon's total net sales in 2025 in millions?,716924,"Amazon's total net sales in 2025 were $716,924 million.",0.79
+256,3,What was Tesla's net income in 2025 in millions?,3855,"Tesla's net income in 2025 was $3,855 million.",0.74
+256,3,What was Apple's operating income in 2025 in millions?,133050,"Apple's operating income in 2025 was $133,050 million.",0.53
+256,3,What was Microsoft's net income in 2025 in millions?,128528,Microsoft's net income in 2025 was $128.528 billion.,0.54
+256,3,What was Tesla's gross profit in 2025 in millions?,17094,Tesla's gross profit in 2025 was $17.094 billion.,0.44
+256,3,What was Amazon's net income in 2025 in millions?,77670,The provided context does not contain information about Amazon's net income in 2025.,0.6
+256,5,What was Tesla's total revenues in 2025 in millions?,94827,"Tesla's total revenues in 2025 were $94,827 million.",0.53
+256,5,What was Apple's total net sales in 2025 in millions?,416161,"Apple's total net sales in 2025 were $416,161 million.",0.6
+256,5,What was Microsoft's total revenue in 2025 in millions?,281724,"Microsoft's total revenue in 2025 was $281,724 million.",0.65
+256,5,What was Google's total revenues in 2025 in millions?,402836,"Google's total revenues in 2025 were $402,836 million.",0.46
+256,5,What was Amazon's total net sales in 2025 in millions?,716924,"Amazon's total net sales in 2025 were $716,924 million.",0.56
+256,5,What was Tesla's net income in 2025 in millions?,3855,"Tesla's net income in 2025 was $3,855 million.",0.48
+256,5,What was Apple's operating income in 2025 in millions?,133050,Apple's operating income in 2025 was $133.050 billion.,0.71
+256,5,What was Microsoft's net income in 2025 in millions?,128528,"Microsoft's net income in 2025 was $101,832 million.",0.56
+256,5,What was Tesla's gross profit in 2025 in millions?,17094,Tesla's gross profit in 2025 was $17.094 billion.,0.53
+256,5,What was Amazon's net income in 2025 in millions?,77670,The net income for Amazon in 2025 was not provided in the provided context from the SEC 10-K filings.,0.6
+512,1,What was Tesla's total revenues in 2025 in millions?,94827,Tesla's total revenues in 2025 were $94.827 billion.,1.25
+512,1,What was Apple's total net sales in 2025 in millions?,416161,The total net sales for Apple in 2025 is not provided in the context provided from the SEC 10-K filings.,0.67
+512,1,What was Microsoft's total revenue in 2025 in millions?,281724,Microsoft's total revenue in 2025 was $224.5 billion.,0.69
+512,1,What was Google's total revenues in 2025 in millions?,402836,"Google's total revenues in 2025 were $402,836 million.",0.44
+512,1,What was Amazon's total net sales in 2025 in millions?,716924,"Amazon's total net sales in 2025 were $716,924 million.",0.58
+512,1,What was Tesla's net income in 2025 in millions?,3855,"The provided context is about Apple Inc., not Tesla. Therefore, there is no information available to determine Tesla's net income in 2025.",0.66
+512,1,What was Apple's operating income in 2025 in millions?,133050,"To calculate Apple's operating income in 2025, you can use the formula:
+
+Operating Income = Gross Revenue - Operating Expenses
+
+Operating Expenses = Cost of Goods Sold + Operating Expenses
+
+From the provided information, we have the following details:
+
+- Gross Revenue is not provided.
+- Operating Expenses are not directly provided.
+
+Without the specific values for Gross Revenue and Operating Expenses, we cannot calculate Apple's operating income in 2025.",1.71
+512,1,What was Microsoft's net income in 2025 in millions?,128528,Microsoft's net income in 2025 was $128.528 billion.,0.47
+512,1,What was Tesla's gross profit in 2025 in millions?,17094,Tesla's gross profit in 2025 was $17.094 billion.,0.5
+512,1,What was Amazon's net income in 2025 in millions?,77670,The net income of Amazon in 2025 was not provided in the provided context.,0.51
+512,3,What was Tesla's total revenues in 2025 in millions?,94827,"Tesla's total revenues in 2025 were $94,827 million.",0.59
+512,3,What was Apple's total net sales in 2025 in millions?,416161,"Apple's total net sales in 2025 were $416,161 million.",0.62
+512,3,What was Microsoft's total revenue in 2025 in millions?,281724,"Microsoft's total revenue in 2025 was $281,724 million.",0.81
+512,3,What was Google's total revenues in 2025 in millions?,402836,"Google's total revenues in 2025 were $402,836 million.",0.57
+512,3,What was Amazon's total net sales in 2025 in millions?,716924,"Amazon's total net sales in 2025 were $716,924 million.",0.6
+512,3,What was Tesla's net income in 2025 in millions?,3855,Tesla's net income in 2025 was $3.855 billion.,0.55
+512,3,What was Apple's operating income in 2025 in millions?,133050,"To calculate Apple's operating income in 2025, we need to subtract the operating expenses from the gross profit. The operating expenses are not provided in the context. Therefore, we cannot determine Apple's operating income in 2025.",0.82
+512,3,What was Microsoft's net income in 2025 in millions?,128528,Microsoft's net income in 2025 was $128.528 billion.,0.46
+512,3,What was Tesla's gross profit in 2025 in millions?,17094,Tesla's gross profit in 2025 was $17.094 billion.,0.59
+512,3,What was Amazon's net income in 2025 in millions?,77670,Amazon's net income in 2025 was $15.2 billion.,1.1
+512,5,What was Tesla's total revenues in 2025 in millions?,94827,"Tesla's total revenues in 2025 were $94,827 million.",0.63
+512,5,What was Apple's total net sales in 2025 in millions?,416161,"Apple's total net sales in 2025 were $416,161 million.",0.58
+512,5,What was Microsoft's total revenue in 2025 in millions?,281724,"Microsoft's total revenue in 2025 was $281,724 million.",0.7
+512,5,What was Google's total revenues in 2025 in millions?,402836,"Google's total revenues in 2025 were $402,836 million.",0.65
+512,5,What was Amazon's total net sales in 2025 in millions?,716924,"Amazon's total net sales in 2025 were $716,924 million.",1.08
+512,5,What was Tesla's net income in 2025 in millions?,3855,Tesla's net income in 2025 was $3.855 billion.,0.58
+512,5,What was Apple's operating income in 2025 in millions?,133050,"To calculate Apple's operating income in 2025, you can use the formula:
+
+Operating Income = Gross Margin - Operating Expenses
+
+From the provided information:
+- Gross Margin for 2025 was $195,201 million
+- Total Operating Expenses for 2025 were $62,151 million
+
+Therefore, Apple's Operating Income in 2025 was $195,201 million - $62,151 million = $133,050 million.",4.03
+512,5,What was Microsoft's net income in 2025 in millions?,128528,"Microsoft's net income in 2025 was $141,833 million.",0.54
+512,5,What was Tesla's gross profit in 2025 in millions?,17094,"Tesla's gross profit in 2025 was $17,094 million.",0.67
+512,5,What was Amazon's net income in 2025 in millions?,77670,Amazon's net income in 2025 was not provided in the provided context from the SEC 10-K filings.,0.83
+1024,1,What was Tesla's total revenues in 2025 in millions?,94827,Tesla's total revenues in 2025 were $402.836 billion.,1.12
+1024,1,What was Apple's total net sales in 2025 in millions?,416161,"Apple's total net sales in 2025 were $365,675 million.",0.61
+1024,1,What was Microsoft's total revenue in 2025 in millions?,281724,Microsoft's total revenue in 2025 was $196.7 billion.,0.79
+1024,1,What was Google's total revenues in 2025 in millions?,402836,"Google's total revenues in 2025 were $402,836 million.",0.55
+1024,1,What was Amazon's total net sales in 2025 in millions?,716924,Amazon's total net sales in 2025 were not provided in the provided context from the SEC 10-K filing.,0.66
+1024,1,What was Tesla's net income in 2025 in millions?,3855,"The provided context does not contain information about Tesla's net income in 2025. The information provided pertains to Alphabet Inc., not Tesla.",0.71
+1024,1,What was Apple's operating income in 2025 in millions?,133050,"To calculate Apple's operating income in 2025, we need to subtract total operating expenses from total net sales. 
+
+Total operating expenses in 2025 were $62,151 million.
+
+Total net sales percentage for operating expenses in 2025 was 15%.
+
+Therefore, total net sales in 2025 can be calculated as $62,151 million / 15% = $413,673.33 million.
+
+Operating income in 2025 can be calculated as total net sales - total operating expenses = $413,673.33 million - $62,151 million = $351,522.33 million.
+
+Therefore, Apple's operating income in 2025 was $351,522.33 million.",2.45
+1024,1,What was Microsoft's net income in 2025 in millions?,128528,"To determine Microsoft's net income in 2025, we need to calculate it using the information provided in the context. 
+
+Operating income increased by $10.1 billion or 17%. Operating income is a measure of profitability before interest and taxes. 
+
+Net income is operating income minus other income (expense), net. 
+
+Therefore, Microsoft's net income in 2025 was $10.1 billion - $4.901 billion = $5.199 billion.",1.75
+1024,1,What was Tesla's gross profit in 2025 in millions?,17094,"The provided context does not contain information about Tesla's gross profit in 2025. The information provided pertains to Alphabet Inc., not Tesla.",0.83
+1024,1,What was Amazon's net income in 2025 in millions?,77670,Amazon's net income in 2025 was $21.9 billion.,0.75
+1024,3,What was Tesla's total revenues in 2025 in millions?,94827,Tesla's total revenues in 2025 were $94.827 billion.,0.73
+1024,3,What was Apple's total net sales in 2025 in millions?,416161,"Apple's total net sales in 2025 were $416,161 million.",0.49
+1024,3,What was Microsoft's total revenue in 2025 in millions?,281724,"Microsoft's total revenue in 2025 was $281,724 million.",1.5
+1024,3,What was Google's total revenues in 2025 in millions?,402836,"Google's total revenues in 2025 were $402,836 million.",0.85
+1024,3,What was Amazon's total net sales in 2025 in millions?,716924,"Amazon's total net sales in 2025 were $716,924 million.",0.73
+1024,3,What was Tesla's net income in 2025 in millions?,3855,Tesla's net income in 2025 was $132.17 billion.,0.64
+1024,3,What was Apple's operating income in 2025 in millions?,133050,Apple's operating income in 2025 was $133.05 billion.,1.04
+1024,3,What was Microsoft's net income in 2025 in millions?,128528,"Microsoft's net income in 2025 was $101,832 million.",0.74
+1024,3,What was Tesla's gross profit in 2025 in millions?,17094,Tesla's gross profit in 2025 was $17.094 billion.,0.82
+1024,3,What was Amazon's net income in 2025 in millions?,77670,"Amazon's net income in 2025 was $77,670 million.",0.67
+1024,5,What was Tesla's total revenues in 2025 in millions?,94827,"Tesla's total revenues in 2025 were $94,827 million.",0.63
+1024,5,What was Apple's total net sales in 2025 in millions?,416161,"Apple's total net sales in 2025 were $416,161 million.",0.85
+1024,5,What was Microsoft's total revenue in 2025 in millions?,281724,"Microsoft's total revenue in 2025 was $281,724 million.",0.66
+1024,5,What was Google's total revenues in 2025 in millions?,402836,"Google's total revenues in 2025 were $402,836 million.",0.64
+1024,5,What was Amazon's total net sales in 2025 in millions?,716924,"Amazon's total net sales in 2025 were $716,924 million.",0.89
+1024,5,What was Tesla's net income in 2025 in millions?,3855,"Tesla's net income in 2025 was $132,170 million.",0.61
+1024,5,What was Apple's operating income in 2025 in millions?,133050,Apple's operating income in 2025 was $133.05 billion.,0.64
+1024,5,What was Microsoft's net income in 2025 in millions?,128528,"Microsoft's net income in 2025 was $101,832 million.",0.99
+1024,5,What was Tesla's gross profit in 2025 in millions?,17094,Tesla's gross profit in 2025 was $17.094 billion.,0.64
+1024,5,What was Amazon's net income in 2025 in millions?,77670,"Amazon's net income in 2025 was $77,670 million.",0.73
